@@ -1,0 +1,82 @@
+These are the questions which I had to solve using Exploratory Data Analysis using data extracted from GitHub (Hyderabad developers with 100+ followers)
+
+1. Who are the top 5 users in Hyderabad with the highest number of followers?
+Users
+>> iam-veeramalla,in28minutes,stacksimplify,NotHarshhaa,thenaveensaggam
+
+2. Who are the 5 earliest registered GitHub users in Hyderabad?
+Users
+>> shabda,sitaramc,pavanpodila,praveenpuglia,abhinav-upadhyay
+
+3. What are the 3 most popular licenses among these users?
+Licenses
+>> other,MIT License,Apache License 2.0
+
+4. Which company do the majority of these developers work at?
+Company
+>> MICROSOFT
+
+5. Which programming language is most popular among these users?
+Language
+>> JavaScript
+
+6. Which programming language is the second most popular among users who joined after 2020?
+Language
+>> Java
+
+7. Which language has the highest average number of stars per repository?
+Language
+>> Perl
+
+8. Let's define leader_strength as followers / (1 + following). Who are the top 5 in terms of leader_strength?
+User login
+>> in28minutes,iam-veeramalla,stacksimplify,NotHarshhaa,ashokitschool
+
+9. What is the correlation between the number of followers and the number of public repositories among users in Hyderabad?
+Correlation
+>> -0.008
+
+10. Does creating more repos help users get more followers? Regression slope of followers on repos
+Regression slope
+>> -0.127
+
+11. Do people typically enable projects and wikis together? Correlation between projects and wiki enabled
+Correlation
+>> 0.223
+
+12. Do hireable users follow more people than those who are not hireable?
+Difference in average following
+>> 27.906
+
+13. Does writing longer bios help users get more followers? Impact of bio length (regression slope)
+Regression slope
+>> 10.276
+
+14. Who created the most repositories on weekends (UTC)? List the top 5 users' login
+Users login
+>> cbitosc,anjijava16,Shekharrajak,elevenpassin,maddydevgits
+
+15. Do hireable users share their email addresses more often?
+Fraction difference
+>> 0.167
+
+16. What is the most common surname (last word in the name)?
+Most common surname
+>> Kumar
+
+
+Additional Insights
+
+1. JavaScript is the dominant programming language in Hyderabad. It is the most popular language overall and remains the top choice even among developers who joined after 2020. This indicates a strong web development culture in the city.
+
+2. Microsoft is the most common company among the high-follower developers in Hyderabad. This aligns with the fact that Microsoft has a major R&D presence in the city.
+
+3. The number of repositories a user has does not correlate with their follower count. The correlation is almost zero. Having many repositories does not guarantee higher popularity.
+
+4. Bio length strongly correlates with follower count. Developers who write meaningful bios tend to have significantly more followers. Each additional bio word is associated with a notable increase in followers.
+
+5. Weekend repository creation is common among Hyderabad developers. Certain users consistently create repositories on weekends, showing strong personal-project or open-source involvement.
+
+6. Hireable users follow more people on average. They are also slightly more likely to share their email, but most users still prefer to keep email private.
+
+7. Perl has the highest average star count among all languages. This is likely due to a few highly starred Perl repositories rather than widespread usage of the language.
